@@ -1,0 +1,443 @@
+:root {
+  --text-color: black;
+  --text-grey-color: rgb(98, 96, 96);
+  --text-white-color: white;
+  --bg-color: white;
+  --font-fam: "Lato", Arial, sans-serif;
+  --bg-green-color: #305666;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  text-decoration: none;
+  color: var(--text-color);
+  font-family: "Lato", Arial, sans-serif;
+  list-style-type: none;
+  border: none;
+}
+header {
+  background-color: var(--text-white-color);
+  position: fixed;
+  top: 0px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.header {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  background-color: var(--text-white-color);
+}
+.header ul {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+.logo img {
+  height: 50px;
+  width: 100px;
+}
+.searchbox {
+  background-color: rgb(235, 235, 177);
+  height: 100%;
+  width: 100%;
+  border-radius: 5%;
+  border: 1px solid black;
+}
+.searchbox input {
+  position: relative;
+  border: none;
+  background-color: transparent;
+}
+.searchbox i {
+  position: absolute;
+  top: 37%;
+  right: 6%;
+  z-index: 2px;
+  background-color: transparent;
+}
+/* footer */
+
+.footer div,
+.footer h2,
+.footer p {
+  background-color: var(--bg-green-color);
+  color: white;
+  padding: 10px;
+}
+
+.footer button {
+  position: relative;
+  margin: 5px;
+  border: 1px solid rgb(254, 254, 254);
+  color: white;
+  background-color: transparent;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+/* main */
+.slide {
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.img2 {
+  display: flex;
+  width: fit-content;
+  animation: slide 20s linear infinite;
+}
+
+.img2 img {
+  width: 100%;
+  flex-shrink: 0;
+}
+.img2:hover {
+  animation-play-state: paused;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-200%);
+  }
+}
+/* session3 */
+.slide2 {
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+}
+
+.img3 {
+  display: flex;
+  width: fit-content;
+  animation: slide2 20s linear infinite;
+}
+
+.img3 img {
+  width: 100%;
+  flex-shrink: 0;
+}
+.img3:hover {
+  animation-play-state: paused;
+  transition: transform 0.3s;
+}
+
+@keyframes slide2 {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-200%);
+  }
+}
+/* session4 */
+.slide3 {
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.img4 {
+  display: flex;
+  width: fit-content;
+  animation: slide3 20s linear infinite;
+}
+
+.img4 img {
+  width: 100%;
+  flex-shrink: 0;
+}
+.img4:hover {
+  animation-play-state: paused;
+}
+
+@keyframes slide3 {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-200%);
+  }
+}
+/* product session*/
+.products {
+  width: 90%;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+}
+
+.products .heading h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.products .heading h2 {
+  font-size: 32px;
+  color: #222;
+}
+
+.products .heading p {
+  color: #777;
+  margin-left: 30%;
+  /* margin-top: 10px; */
+}
+
+/* Product Grid */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  /* object-fit: cover; */
+  display: block;
+}
+
+.card h4 {
+  margin: 12px 12px 5px;
+  font-size: 15px;
+  color: #222;
+}
+
+.card p {
+  margin: 0 12px;
+  font-size: 14px;
+  color: #666;
+  min-height: 40px;
+}
+.card h5 {
+  margin: 12px;
+  font-size: 18px;
+  color: #000;
+}
+.card h5 span {
+  margin-left: 8px;
+  color: #888;
+  font-size: 14px;
+  text-decoration: line-through;
+}
+.card button {
+  width: calc(100% - 24px);
+  margin: 0 12px 15px;
+  padding: 10px;
+  border: none;
+  background: #2d4f5d;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover {
+  background: #000;
+}
+/* mediaquery */
+/* 
+   Large Tablets (1024px)
+ */
+@media (max-width:1024px){
+
+  .header{
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .header ul{
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .searchbox{
+    width:220px;
+  }
+
+  .products{
+    margin-top:120px;
+  }
+
+  .product-container{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+  .card img{
+    height:220px;
+  }
+
+  .footer{
+    padding:20px;
+  }
+}
+
+/* 
+   Tablets (768px)
+ */
+@media (max-width:768px){
+
+  .header{
+    position:relative;
+    height:auto;
+    padding:10px;
+  }
+
+  .header ul{
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+  }
+
+  .logo{
+    text-align:center;
+    margin-bottom:10px;
+  }
+
+  .searchbox{
+    width:250px;
+  }
+
+  main{
+    margin-top:20px;
+  }
+
+  .products{
+    width:95%;
+  }
+
+  .product-container{
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+  }
+
+  .card img{
+    height:200px;
+  }
+
+  .heading h2{
+    font-size:28px;
+  }
+
+  .footer h2{
+    font-size:20px;
+  }
+
+  .footer button{
+    font-size:13px;
+    padding:6px 10px;
+  }
+}
+
+/* 
+   Mobile (576px)
+ */
+@media (max-width:576px){
+
+  .header{
+    padding:10px;
+  }
+
+  .header ul{
+    flex-direction:column;
+    gap:8px;
+    align-items:center;
+  }
+
+  .logo img{
+    width:90px;
+    height:auto;
+  }
+
+  .searchbox{
+    width:90%;
+  }
+
+  .searchbox input{
+    width:100%;
+    padding:8px;
+  }
+
+  .products{
+    width:95%;
+    margin:20px auto;
+  }
+
+  .heading h2{
+    font-size:22px;
+  }
+
+  .product-container{
+    grid-template-columns:1fr;
+  }
+
+  .card img{
+    height:260px;
+  }
+
+  .card h4{
+    font-size:16px;
+  }
+
+  .card p{
+    font-size:14px;
+  }
+
+  .card h5{
+    font-size:18px;
+  }
+
+  .card button{
+    font-size:15px;
+  }
+
+  .footer{
+    text-align:center;
+  }
+
+  .footer button{
+    display:inline-block;
+    margin:5px;
+    font-size:12px;
+  }
+
+  .footer h2{
+    font-size:18px;
+  }
+
+  .footer p{
+    font-size:14px;
+    line-height:1.6;
+  }
+}
